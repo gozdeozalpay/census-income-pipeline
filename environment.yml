@@ -1,0 +1,22 @@
+name: new_python_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - joblib
+  - jupyter
+  - ipykernel
+  - notebook
+  - lightgbm
+  - xgboost
+  - pip:
+      - imbalanced-learn>=0.11
+      - category-encoders>=2.6
